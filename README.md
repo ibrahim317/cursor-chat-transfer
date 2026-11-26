@@ -1,6 +1,11 @@
-# Cursor Chat Transfer
+# ⚠️ ARCHIVED: Cursor Chat Transfer
 
-> **Archived:** I no longer use Cursor, so I'm unable to maintain and test this extension against current versions. If you fork this project and continue maintaining it, I'd be happy to link your fork here. Please email me at [i.aboelsoud21@gmail.com](mailto:i.aboelsoud21@gmail.com). For more context, see [my comment on issue #22](https://github.com/ibrahim317/cursor-chat-transfer/issues/22#issuecomment-7191382757).
+> [!WARNING]
+> **THIS PROJECT IS NO LONGER MAINTAINED.** I no longer use Cursor, so I cannot test or maintain this extension for current Cursor versions.
+>
+> **Want to continue maintaining it?** Fork the project and email me at [i.aboelsoud21@gmail.com](mailto:i.aboelsoud21@gmail.com). I'll be happy to link your fork here.
+>
+> For more context, see [my comment on issue #22](https://github.com/ibrahim317/cursor-chat-transfer/issues/22#issuecomment-7191382757).
 
 Transfer your AI chat conversations between Cursor IDE workspaces and devices with an intuitive UI.
 <p align="center">
